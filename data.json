@@ -1,23 +1,23 @@
 {
   "metrics": {
     "crack321": {
-      "value": 13.1,
-      "asOf": "2026-12-08",
+      "value": 23.2,
+      "asOf": "2026-12-15",
       "source": "מחושב · ספוט USGC מול Brent (EIA)",
-      "weeklyPct": -47.5,
-      "yearlyPct": -24.4
+      "weeklyPct": 77.1,
+      "yearlyPct": 63.0
     },
     "brent": {
-      "value": 101.36,
-      "asOf": "2026-12-08",
+      "value": 83.33,
+      "asOf": "2026-12-15",
       "source": "EIA · Brent ספוט",
-      "weeklyPct": 3.1,
-      "yearlyPct": 60.1
+      "weeklyPct": -17.8,
+      "yearlyPct": 35.4
     },
     "ttf": {
-      "value": 67.84,
-      "asOf": "2026-12-16",
-      "weeklyPct": -14.1,
+      "value": 69.83,
+      "asOf": "2026-12-17",
+      "weeklyPct": -9.4,
       "yearlyPct": null,
       "source": "TradingEconomics · סריקה (שינוי שבועי נבנה מריצות קודמות)"
     },
@@ -36,11 +36,11 @@
       "yearlyPct": 39.0
     },
     "kerosene": {
-      "value": 2.958,
-      "asOf": "2026-12-08",
+      "value": 2.712,
+      "asOf": "2026-12-15",
       "source": "EIA · ספוט מפרץ מקסיקו",
-      "weeklyPct": -11.4,
-      "yearlyPct": 45.9
+      "weeklyPct": -8.3,
+      "yearlyPct": 41.5
     },
     "hormuzTankers": {
       "value": null,
@@ -64,25 +64,25 @@
       "source": "דורש הזנה ידנית"
     },
     "usExports": {
-      "value": 11.95,
-      "asOf": "2026-12-04",
+      "value": 12.59,
+      "asOf": "2026-12-11",
       "source": "EIA · שבועי",
-      "weeklyPct": 6.3,
-      "yearlyPct": 6.8
+      "weeklyPct": 5.4,
+      "yearlyPct": 3.5
     },
     "crudeStocks": {
-      "value": 2.36,
-      "asOf": "2026-12-04",
+      "value": -2.07,
+      "asOf": "2026-12-11",
       "weeklyPct": null,
       "yearlyPct": null,
-      "source": "EIA · שינוי שבועי (רמה 424.6 מלמ\"ח)"
+      "source": "EIA · שינוי שבועי (רמה 422.5 מלמ\"ח)"
     },
     "distillateStocks": {
-      "value": 5.89,
-      "asOf": "2026-12-04",
+      "value": 0.64,
+      "asOf": "2026-12-11",
       "weeklyPct": null,
       "yearlyPct": null,
-      "source": "EIA · שינוי שבועי (רמה 112.7 מלמ\"ח)"
+      "source": "EIA · שינוי שבועי (רמה 113.3 מלמ\"ח)"
     }
   },
   "log": [
@@ -90,125 +90,143 @@
       "ok": true,
       "src": "Yahoo auth",
       "msg": "1 עוגיות, בלי crumb — ננסה בלעדיו",
-      "t": "2026-12-17T01:14:04+00:00"
+      "t": "2026-12-17T21:01:28+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo ULSD / heating oil",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-17T01:14:11+00:00"
+      "t": "2026-12-17T21:01:35+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo RBOB gasoline",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-17T01:14:11+00:00"
+      "t": "2026-12-17T21:01:35+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo Dutch TTF gas",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-17T01:14:11+00:00"
+      "t": "2026-12-17T21:01:35+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo Brent front-month",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-17T01:14:11+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Stooq ttf",
-      "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-17T01:14:14+00:00"
+      "t": "2026-12-17T21:01:35+00:00"
     },
     {
       "ok": false,
       "src": "Stooq ulsd",
       "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-17T01:14:14+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Stooq brent",
-      "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-17T01:14:14+00:00"
+      "t": "2026-12-17T21:01:38+00:00"
     },
     {
       "ok": false,
       "src": "Stooq rbob",
       "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-17T01:14:14+00:00"
+      "t": "2026-12-17T21:01:38+00:00"
+    },
+    {
+      "ok": false,
+      "src": "Stooq brent",
+      "msg": "חסימת בוטים (דף HTML)",
+      "t": "2026-12-17T21:01:38+00:00"
+    },
+    {
+      "ok": false,
+      "src": "Stooq ttf",
+      "msg": "חסימת בוטים (דף HTML)",
+      "t": "2026-12-17T21:01:38+00:00"
     },
     {
       "ok": true,
       "src": "TradingEconomics TTF",
-      "msg": "67.84 EUR/MWh @ 2026-12-16 (סריקה)",
-      "t": "2026-12-17T01:14:14+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA בנזין קמעונאי",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:35+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA קרוסין ספוט USGC",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:35+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA דיזל קמעונאי",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:35+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA ייצוא נפט ומוצרים",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:35+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA מלאי גולמי",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:35+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA בנזין ספוט USGC",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:56+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA מלאי תזקיקים",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:56+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA Brent ספוט",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:56+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA ULSD ספוט USGC",
-      "msg": "TimeoutError: The read operation timed out",
-      "t": "2026-12-17T01:14:56+00:00"
+      "msg": "69.83 EUR/MWh @ 2026-12-17 (סריקה)",
+      "t": "2026-12-17T21:01:38+00:00"
     },
     {
       "ok": true,
-      "src": "מיזוג",
-      "msg": "8 ערכים קודמים נשמרו",
-      "t": "2026-12-17T01:14:56+00:00"
+      "src": "EIA קרוסין ספוט USGC",
+      "msg": "2.7120 @ 2026-12-15 (500 נקודות)",
+      "t": "2026-12-17T21:01:39+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA דיזל קמעונאי",
+      "msg": "5.0150 @ 2026-12-14 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA בנזין קמעונאי",
+      "msg": "3.3930 @ 2026-12-14 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA ייצוא נפט ומוצרים",
+      "msg": "12.5880 @ 2026-12-11 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA מלאי גולמי",
+      "msg": "422.4810 @ 2026-12-11 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA Brent ספוט",
+      "msg": "83.3300 @ 2026-12-15 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA בנזין ספוט USGC",
+      "msg": "2.3200 @ 2026-12-15 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA ULSD ספוט USGC",
+      "msg": "2.9680 @ 2026-12-15 (500 נקודות)",
+      "t": "2026-12-17T21:01:40+00:00"
+    },
+    {
+      "ok": true,
+      "src": "EIA מלאי תזקיקים",
+      "msg": "113.3400 @ 2026-12-11 (500 נקודות)",
+      "t": "2026-12-17T21:01:41+00:00"
+    },
+    {
+      "ok": true,
+      "src": "crudeStocks",
+      "msg": "-2.07 מיליון חביות",
+      "t": "2026-12-17T21:01:41+00:00"
+    },
+    {
+      "ok": true,
+      "src": "distillateStocks",
+      "msg": "+0.64 מיליון חביות",
+      "t": "2026-12-17T21:01:41+00:00"
+    },
+    {
+      "ok": true,
+      "src": "גיבוי",
+      "msg": "Brent נלקח מ-EIA ספוט",
+      "t": "2026-12-17T21:01:41+00:00"
+    },
+    {
+      "ok": true,
+      "src": "מרווח זיקוק",
+      "msg": "23.2 $/חבית @ 2026-12-15",
+      "t": "2026-12-17T21:01:41+00:00"
     }
   ],
   "filled": 9,
   "total": 12,
-  "elapsed": 55.7,
-  "updatedAt": "2026-12-17T01:14:56+00:00"
+  "elapsed": 16.0,
+  "updatedAt": "2026-12-17T21:01:41+00:00"
 }
