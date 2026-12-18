@@ -15,9 +15,9 @@
       "yearlyPct": 35.4
     },
     "ttf": {
-      "value": 70.42,
+      "value": 71.41,
       "asOf": "2026-12-18",
-      "weeklyPct": -5.7,
+      "weeklyPct": -4.4,
       "yearlyPct": null,
       "source": "TradingEconomics · סריקה (שינוי שבועי נבנה מריצות קודמות)"
     },
@@ -90,125 +90,125 @@
       "ok": true,
       "src": "Yahoo auth",
       "msg": "1 עוגיות, בלי crumb — ננסה בלעדיו",
-      "t": "2026-12-18T21:00:10+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Yahoo Brent front-month",
-      "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-18T21:00:16+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Yahoo RBOB gasoline",
-      "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-18T21:00:16+00:00"
+      "t": "2026-12-18T23:15:55+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo Dutch TTF gas",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-18T21:00:16+00:00"
+      "t": "2026-12-18T23:16:02+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo ULSD / heating oil",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-18T21:00:16+00:00"
+      "t": "2026-12-18T23:16:02+00:00"
     },
     {
       "ok": false,
-      "src": "Stooq brent",
-      "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-18T21:00:20+00:00"
+      "src": "Yahoo Brent front-month",
+      "msg": "שתי הנקודות נכשלו (429/חסימה)",
+      "t": "2026-12-18T23:16:02+00:00"
     },
     {
       "ok": false,
-      "src": "Stooq ulsd",
-      "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-18T21:00:20+00:00"
+      "src": "Yahoo RBOB gasoline",
+      "msg": "שתי הנקודות נכשלו (429/חסימה)",
+      "t": "2026-12-18T23:16:02+00:00"
     },
     {
       "ok": false,
       "src": "Stooq ttf",
       "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:03+00:00"
+    },
+    {
+      "ok": false,
+      "src": "Stooq brent",
+      "msg": "חסימת בוטים (דף HTML)",
+      "t": "2026-12-18T23:16:03+00:00"
     },
     {
       "ok": false,
       "src": "Stooq rbob",
       "msg": "חסימת בוטים (דף HTML)",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:03+00:00"
+    },
+    {
+      "ok": false,
+      "src": "Stooq ulsd",
+      "msg": "חסימת בוטים (דף HTML)",
+      "t": "2026-12-18T23:16:03+00:00"
     },
     {
       "ok": true,
       "src": "TradingEconomics TTF",
-      "msg": "70.42 EUR/MWh @ 2026-12-18 (סריקה)",
-      "t": "2026-12-18T21:00:20+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA ייצוא נפט ומוצרים",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
+      "msg": "71.41 EUR/MWh @ 2026-12-18 (סריקה)",
+      "t": "2026-12-18T23:16:03+00:00"
     },
     {
       "ok": false,
       "src": "EIA מלאי גולמי",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA קרוסין ספוט USGC",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA דיזל קמעונאי",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
     },
     {
       "ok": false,
       "src": "EIA בנזין קמעונאי",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
     },
     {
       "ok": false,
-      "src": "EIA בנזין ספוט USGC",
+      "src": "EIA קרוסין ספוט USGC",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA דיזל קמעונאי",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-18T23:16:04+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA ייצוא נפט ומוצרים",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-18T23:16:04+00:00"
     },
     {
       "ok": false,
       "src": "EIA ULSD ספוט USGC",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
     },
     {
       "ok": false,
       "src": "EIA מלאי תזקיקים",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:20+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA בנזין ספוט USGC",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-18T23:16:04+00:00"
     },
     {
       "ok": false,
       "src": "EIA Brent ספוט",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-18T21:00:21+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
     },
     {
       "ok": true,
       "src": "מיזוג",
       "msg": "8 ערכים קודמים נשמרו",
-      "t": "2026-12-18T21:00:21+00:00"
+      "t": "2026-12-18T23:16:04+00:00"
     }
   ],
   "filled": 9,
   "total": 12,
-  "elapsed": 14.2,
-  "updatedAt": "2026-12-18T21:00:21+00:00"
+  "elapsed": 12.6,
+  "updatedAt": "2026-12-18T23:16:04+00:00"
 }
