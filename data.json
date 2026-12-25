@@ -8,11 +8,11 @@
       "yearlyPct": 63.0
     },
     "brent": {
-      "value": 83.33,
-      "asOf": "2026-12-15",
-      "source": "EIA · Brent ספוט",
-      "weeklyPct": -17.8,
-      "yearlyPct": 35.4
+      "value": 90.8,
+      "asOf": "2026-12-24",
+      "source": "חוזה Brent קרוב",
+      "weeklyPct": 1.3,
+      "yearlyPct": 49.7
     },
     "ttf": {
       "value": 64.75,
@@ -90,125 +90,113 @@
       "ok": true,
       "src": "Yahoo auth",
       "msg": "1 עוגיות, בלי crumb — ננסה בלעדיו",
-      "t": "2026-12-25T21:54:11+00:00"
+      "t": "2026-12-25T23:38:41+00:00"
+    },
+    {
+      "ok": true,
+      "src": "Yahoo Brent front-month",
+      "msg": "90.8000 @ 2026-12-24 (251 ימים)",
+      "t": "2026-12-25T23:38:44+00:00"
+    },
+    {
+      "ok": true,
+      "src": "Yahoo ULSD / heating oil",
+      "msg": "3.1600 @ 2026-12-24 (251 ימים)",
+      "t": "2026-12-25T23:38:44+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo Dutch TTF gas",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-25T21:54:17+00:00"
+      "t": "2026-12-25T23:38:47+00:00"
     },
     {
       "ok": false,
       "src": "Yahoo RBOB gasoline",
       "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-25T21:54:17+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Yahoo ULSD / heating oil",
-      "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-25T21:54:17+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Yahoo Brent front-month",
-      "msg": "שתי הנקודות נכשלו (429/חסימה)",
-      "t": "2026-12-25T21:54:17+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Stooq ulsd",
-      "msg": "אין תשובה",
-      "t": "2026-12-25T21:55:58+00:00"
+      "t": "2026-12-25T23:38:47+00:00"
     },
     {
       "ok": false,
       "src": "Stooq rbob",
-      "msg": "אין תשובה",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "Stooq brent",
-      "msg": "אין תשובה",
-      "t": "2026-12-25T21:55:58+00:00"
+      "msg": "חסימת בוטים (דף HTML)",
+      "t": "2026-12-25T23:38:50+00:00"
     },
     {
       "ok": false,
       "src": "Stooq ttf",
-      "msg": "אין תשובה",
-      "t": "2026-12-25T21:55:58+00:00"
+      "msg": "חסימת בוטים (דף HTML)",
+      "t": "2026-12-25T23:38:50+00:00"
     },
     {
       "ok": true,
       "src": "TradingEconomics TTF",
       "msg": "64.75 EUR/MWh @ 2026-12-25 (סריקה)",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA מלאי גולמי",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA ייצוא נפט ומוצרים",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA קרוסין ספוט USGC",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA דיזל קמעונאי",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
+      "t": "2026-12-25T23:38:50+00:00"
     },
     {
       "ok": false,
       "src": "EIA בנזין קמעונאי",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
+      "t": "2026-12-25T23:38:50+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA ייצוא נפט ומוצרים",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-25T23:38:50+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA מלאי גולמי",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-25T23:38:50+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA דיזל קמעונאי",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-25T23:38:50+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA קרוסין ספוט USGC",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-25T23:38:50+00:00"
     },
     {
       "ok": false,
       "src": "EIA מלאי תזקיקים",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA ULSD ספוט USGC",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
-    },
-    {
-      "ok": false,
-      "src": "EIA Brent ספוט",
-      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
+      "t": "2026-12-25T23:38:51+00:00"
     },
     {
       "ok": false,
       "src": "EIA בנזין ספוט USGC",
       "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
-      "t": "2026-12-25T21:55:58+00:00"
+      "t": "2026-12-25T23:38:51+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA ULSD ספוט USGC",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-25T23:38:51+00:00"
+    },
+    {
+      "ok": false,
+      "src": "EIA Brent ספוט",
+      "msg": "HTTP 403 | <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1>   You don't have permission to access \"ht",
+      "t": "2026-12-25T23:38:51+00:00"
     },
     {
       "ok": true,
       "src": "מיזוג",
-      "msg": "8 ערכים קודמים נשמרו",
-      "t": "2026-12-25T21:55:58+00:00"
+      "msg": "7 ערכים קודמים נשמרו",
+      "t": "2026-12-25T23:38:51+00:00"
     }
   ],
   "filled": 9,
   "total": 12,
-  "elapsed": 111.0,
-  "updatedAt": "2026-12-25T21:55:58+00:00"
+  "elapsed": 13.6,
+  "updatedAt": "2026-12-25T23:38:51+00:00"
 }
